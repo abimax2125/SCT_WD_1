@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clean Landing Page</title>
+  <link rel="icon" href="https://via.placeholder.com/16x16.png?text=F" type="image/png" />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body, html {
+      height: 100%;
+      font-family: 'Segoe UI', sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: #0072ff;
+      color: white;
+    }
+
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background: rgba(0, 0, 0, 0.2);
+      backdrop-filter: blur(10px);
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+      z-index: 1000;
+    }
+
+    header nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 600;
+      transition: color 0.3s;
+    }
+
+    header nav a:hover {
+      color: #ffda77;
+    }
+
+    .home {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      text-align: center;
+      padding: 60px;
+    }
+
+    .home h1 {
+      font-size: 3.5rem;
+      margin-bottom: 20px;
+    }
+
+    .home p {
+      font-size: 1.3rem;
+      max-width: 600px;
+    }
+
+    section {
+      padding: 100px 60px;
+    }
+
+    .about,
+    .services,
+    .contact {
+      background: #0072ff;
+    }
+
+    footer {
+      background: rgba(0,0,0,0.2);
+      color: #ddd;
+      text-align: center;
+      padding: 20px;
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+      backdrop-filter: blur(10px);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">MyBrand</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="home" id="home">
+    <h1>Welcome to Our World</h1>
+    <p>We craft beautiful and modern web experiences that inspire and engage your audience.</p>
+  </section>
+
+  <section class="about" id="about">
+    <h2>About Us</h2>
+    <p>We are a passionate team of designers and developers who believe in creativity and excellence. We help bring your ideas to life.</p>
+  </section>
+
+  <section class="services" id="services">
+    <h2>Our Services</h2>
+    <p>We offer responsive web design, branding solutions, e-commerce platforms, and custom application development tailored to your needs.</p>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>Let’s talk about your next project. Reach out and we'll get back to you as soon as we can.</p>
+  </section>
+
+  <footer>
+    &copy; 2025 MyBrand. All rights reserved.
+  </footer>
+</body>
+</html>
